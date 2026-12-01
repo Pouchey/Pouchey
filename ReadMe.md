@@ -1,90 +1,33 @@
-<div><br></div>
-<h1 align="center">
-  Welcome here , I'm Théophile Rouchet 👋
-  <div><br></div>
-</h1>
+<a href="https://theophilerouchet.fr"><img src="assets/card.png" alt="Théophile Rouchet, freelance software engineer: web, mobile, DevOps and AI" width="100%" /></a>
 
-<h1 align="center" >
-  <div><br></div>
-  <img src=https://www.serli.com/wp-content/themes/serli/dist/images/main-logo_48400369.png" alt="Serli" width="300px" />
-  <div><br></div>
-</h1>
+# Hi, I'm Théophile
 
-<h3 align="center">💫 About Me: </h3>
-<div><br></div>
+Freelance software engineer in Poitiers, France: full-stack, mobile and DevOps. I build tech products from scoping to production, lead a mobile team as a certified Scrum Master (PSM I), and help teams use AI where it is useful.
 
-- 🔭 I’m currently working at **[Serli](https://www.serli.fr/)**
-- 💬 Ask me about **Web Development**
-- ⚡ Fun fact : "I'm not a robot" 🤖
+**[Play my portfolio](https://theophilerouchet.fr)**: beat the bosses to discover my career. In a hurry? [My work](https://theophilerouchet.fr/work), [my resume](https://theophilerouchet.fr/cv) and [my blog](https://theophilerouchet.fr/blog) are one click away.
 
-<div><br></div>
-<h3 align="center">🌐 Socials: </h3>
-<div align="center">
+## What I do
 
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](htttps://discord.gg/Théophile#8449)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/th%C3%A9ophile-rouchet-5505511ba)
-[![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/ByPouchey)
+- **Web & mobile development**: from scoping to production, or joining your team on an existing product
+- **Team lead & Scrum Master**: organising the work of a team, with a hand in the code
+- **AI support**: agentic development, workflows, and measuring what they bring
 
-</div>
+## What I work with
 
-<div><br></div>
-<h3 align="center">💻 Tech Stack: </h3>
-<div><br></div>
+| | |
+|---|---|
+| **Web & mobile** | TypeScript, React, React Native, Expo, Angular |
+| **Back end** | Node.js, NestJS, Serverless, SQL, Java |
+| **Cloud & DevOps** | AWS, Terraform, Docker, GitHub Actions, Jenkins |
+| **AI** | Agentic coding, AI workflows, AI code review |
 
-<div align="center">
-<div><br></div>
+## Some projects
 
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![vite](https://img.shields.io/badge/vite-%23F7DF1E.svg?style=for-the-badge&logo=vite&logoColor=black)
-![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black)
-![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Styled Components](https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white)
-![Threejs](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![NPM](https://img.shields.io/badge/NPM-%23000000.svg?style=for-the-badge&logo=npm&logoColor=white)
-![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white)
-![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
-![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
+- **[This portfolio](https://theophilerouchet.fr)**: a game drawn in code, made with an AI agent. [What I measured](https://theophilerouchet.fr/blog/refondre-portfolio-avec-agent-ia)
+- **[Advent of Code](https://pouchey.github.io/AoC/)**: my solutions, replayed step by step
+- **[Jade Rowley's songlist](https://github.com/Pouchey/jade-site)**: songs, live requests and setlists for a singer
+- **[Hugo Pasquier's portfolio](https://hugopasquier.netlify.app)**: an interactive 3D portfolio for a game developer
 
-<div><br></div>
-</div>
+## Let's work together
 
----
-
-<div><br></div>
-<h3 align="center">📊 GitHub Stats:</h3>
-<div><br></div>
-
-<div align="center">
-
-![](https://github-readme-stats.vercel.app/api?username=Pouchey&theme=react&hide_border=true&include_all_commits=false&count_private=true)
-![](https://github-readme-streak-stats.herokuapp.com/?user=Pouchey&theme=react&hide_border=true)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Pouchey&theme=react&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
-
-</div>
-
----
-
-<div><br></div>
-<h3 align="center">✍️ Random Dev Quote:</h3>
-<div><br></div>
-
-<div align="center">
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-</div>
-
----
-
-<p align="right">
-  <img src="https://visitcount.itsvg.in/api?id=Pouchey&icon=5&color=0"/>
-
-<p>
+A project or an assignment in mind? I work remotely or on site, in French or in English: [get in touch](https://theophilerouchet.fr/work#contact), or find me on [LinkedIn](https://www.linkedin.com/in/th%C3%A9ophile-rouchet-5505511ba).
