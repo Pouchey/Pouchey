@@ -23,7 +23,7 @@ Freelance software engineer in Poitiers, France: full-stack, mobile and DevOps. 
 
 ## Some projects
 
-- **[This portfolio](https://theophilerouchet.fr)**: a game drawn in code, made with an AI agent. [What I measured](https://theophilerouchet.fr/blog/refondre-portfolio-avec-agent-ia)
+- **[This portfolio](https://theophilerouchet.fr)**: a game drawn in code, made with an AI agent. [How it is designed](https://theophilerouchet.fr/blog/refondre-portfolio-avec-agent-ia)
 - **[Advent of Code](https://pouchey.github.io/AoC/)**: my solutions, replayed step by step
 - **[Jade Rowley's songlist](https://github.com/Pouchey/jade-site)**: songs, live requests and setlists for a singer
 - **[Hugo Pasquier's portfolio](https://hugopasquier.netlify.app)**: an interactive 3D portfolio for a game developer
